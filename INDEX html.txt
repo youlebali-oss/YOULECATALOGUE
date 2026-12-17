@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You Le Holidays | Bali Private Tour & Ground Transport</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #161922;
+      --muted: #5c6475;
+      --accent: #0f766e;
+      --accent-dark: #115e59;
+      --wa: #16a34a;
+      --wa-dark: #15803d;
+      --border: #e5e7eb;
+      --tag-bg: #f0fdfa;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 16px;
+    }
+
+    .container {
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #0f766e 0%, #134e4a 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 22px 20px;
+      box-shadow: 0 8px 24px rgba(15, 118, 110, 0.16);
+      margin-bottom: 14px;
+    }
+
+    .brand {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .tagline {
+      font-size: 13px;
+      opacity: 0.92;
+      margin-top: 4px;
+    }
+
+    .bio {
+      font-size: 13px;
+      margin-top: 10px;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 10px 12px;
+      border-radius: 10px;
+    }
+
+    .controls {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .control-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .btn-filter {
+      flex: 1;
+      min-width: 80px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 8px 10px;
+      border-radius: 9px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-filter.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--tag-bg);
+      color: var(--accent-dark);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .title-en {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .title-zh {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent-dark);
+    }
+
+    .desc-en {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .desc-zh {
+      font-size: 13px;
+      color: #374151;
+      margin-top: 4px;
+    }
+
+    .price-box {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .price-main {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .price-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--wa);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-wa:hover {
+      background: var(--wa-dark);
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 18px;
+      padding-bottom: 16px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">You Le Holidays</div>
+      <div class="tagline lang-en">Your Trusted Bali Private Tour &amp; Ground Transport Partner</div>
+      <div class="tagline lang-zh">您值得信赖的巴厘岛私人包车与地接伙伴</div>
+      <div class="bio">
+        <div class="lang-en">Private Bali tours, car + driver (Mandarin &amp; English speaking available), and 24/7 airport transfers. Flexible itinerary &amp; great value.</div>
+        <div class="lang-zh">巴厘岛私人定制游、专业包车配司机（可选中文/英文司机）及24小时机场接送。行程灵活，高性价比。</div>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Filters">
+      <div class="control-group" id="lang-switch">
+        <button type="button" class="btn-filter active" data-lang="both">EN + 中文</button>
+        <button type="button" class="btn-filter" data-lang="en">English</button>
+        <button type="button" class="btn-filter" data-lang="zh">中文</button>
+      </div>
+      <div class="control-group" id="cat-switch">
+        <button type="button" class="btn-filter active" data-cat="all">All / 全部</button>
+        <button type="button" class="btn-filter" data-cat="transport">Transfer &amp; Car / 包车接送</button>
+        <button type="button" class="btn-filter" data-cat="tour">Day Tours / 一日游</button>
+      </div>
+    </section>
+
+    <main id="catalog-list">
+      <!-- 1. Airport Transfer -->
+      <article class="card" data-cat="transport">
+        <span class="badge lang-en">24/7 Transfer</span>
+        <span class="badge lang-zh">24小时接送</span>
+        <div class="title-en lang-en">Airport Transfer (Ngurah Rai DPS)</div>
+        <div class="title-zh lang-zh">机场接送（伍拉莱机场 DPS）</div>
+        <p class="desc-en lang-en">Private pick-up or drop-off to Kuta, Seminyak, Canggu, Jimbaran, Nusa Dua, or Ubud. Includes fuel &amp; driver.</p>
+        <p class="desc-zh lang-zh">24小时巴厘岛机场接/送机服务，覆盖库塔、水明漾、苍古、金巴兰、努沙杜瓦及乌布等区域，含油费与司机。</p>
+        <div class="price-box">
+          <div>
+            <div class="price-main lang-en">From IDR 200,000 / car (one-way)</div>
+            <div class="price-sub lang-zh">印尼盾 200,000 起 / 车（单程）</div>
+          </div>
+          <a class="btn-wa" target="_blank" rel="noopener"
+             href="https://wa.me/6281237846695?text=Hello%20You%20Le%20Holidays%2C%20I%20would%20like%20to%20book%20Airport%20Transfer%20%2F%20%E6%88%91%E6%83%B3%E9%A2%84%E8%AE%A2%E6%9C%BA%E5%9C%BA%E6%8E%A5%E9%80%81">
+            WhatsApp Booking / 微信与WA咨询
+          </a>
+        </div>
+      </article>
+
+      <!-- 2. Private Car Charter -->
+      <article class="card" data-cat="transport">
+        <span class="badge lang-en">10 Hours Charter</span>
+        <span class="badge lang-zh">10小时包车</span>
+        <div class="title-en lang-en">Private Car Charter (Full Day / 10 Hours)</div>
+        <div class="title-zh lang-zh">私人全天包车（10小时）</div>
+        <p class="desc-en lang-en">Private car (Avanza / Innova Reborn / HiAce) + driver &amp; fuel. Custom route based on your Bali itinerary.</p>
+        <p class="desc-zh lang-zh">舒适私人包车（可选 Avanza / Innova Reborn / HiAce）含油费及司机，可根据您的行程自由规划路线。</p>
+        <div class="price-box">
+          <div>
+            <div class="price-main lang-en">From IDR 600,000 / 10 hours</div>
+            <div class="price-sub lang-zh">印尼盾 600,000 起 / 10小时</div>
+          </div>
+          <a class="btn-wa" target="_blank" rel="noopener"
+             href="https://wa.me/6281237846695?text=Hello%20You%20Le%20Holidays%2C%20I%20would%20like%20to%20check%20Private%20Car%20Charter%20availability%20%2F%20%E6%88%91%E6%83%B3%E5%92%A8%E8%AF%A2%E7%A7%81%E4%BA%BA%E5%8C%85%E8%BD%A6%E6%97%A5%E6%9C%9F">
+            Check Date / 咨询档期
+          </a>
+        </div>
+      </article>
+
+      <!-- 3. Ubud & Kintamani Tour -->
+      <article class="card" data-cat="tour">
+        <span class="badge lang-en">Culture &amp; Volcano</span>
+        <span class="badge lang-zh">文化与火山</span>
+        <div class="title-en lang-en">Ubud &amp; Kintamani Heritage Tour</div>
+        <div class="title-zh lang-zh">乌布与京打马尼深度游</div>
+        <p class="desc-en lang-en">Tegalalang Rice Terrace, Tirta Empul, Kintamani Volcano View (Mt. Batur), &amp; Ubud Palace/Art Market (~10 hrs).</p>
+        <p class="desc-zh lang-zh">打卡德格拉朗梯田、圣泉寺、京打马尼火山观景台及乌布皇宫/传统集市。私人包车深度游，约10小时。</p>
+        <div class="price-box">
+          <div>
+            <div class="price-main lang-en">From IDR 650,000 / car (up to 5 pax)</div>
+            <div class="price-sub lang-zh">印尼盾 650,000 起 / 车（最多5人）</div>
+          </div>
+          <a class="btn-wa" target="_blank" rel="noopener"
+             href="https://wa.me/6281237846695?text=Hello%20You%20Le%20Holidays%2C%20I%20want%20to%20book%20Ubud%20%26%20Kintamani%20Tour%20%2F%20%E6%88%91%E6%83%B3%E9%A2%84%E8%AE%A2%E4%B9%8C%E5%B8%83%E4%B8%8E%E4%BA%AC%E6%89%93%E9%A9%AC%E5%B0%BC%E4%B8%80%E6%97%A5%E6%B8%B8">
+            Book Tour / 立即预订
+          </a>
+        </div>
+      </article>
+
+      <!-- 4. South Bali & Uluwatu Sunset Tour -->
+      <article class="card" data-cat="tour">
+        <span class="badge lang-en">Cliffs &amp; Sunset</span>
+        <span class="badge lang-zh">悬崖与日落</span>
+        <div class="title-en lang-en">South Bali &amp; Uluwatu Sunset Tour</div>
+        <div class="title-zh lang-zh">巴厘岛南部与乌鲁瓦图日落游</div>
+        <p class="desc-en lang-en">Tanjung Benoa / Melasti Beach, GWK, Uluwatu Temple &amp; Kecak Dance, ending with Jimbaran seafood dinner.</p>
+        <p class="desc-zh lang-zh">游览南湾/美拉斯蒂海滩、神鹰广场（GWK）、乌鲁瓦图情人崖与凯恰克火舞，最后享用地道金巴兰海鲜晚餐。</p>
+        <div class="price-box">
+          <div>
+            <div class="price-main lang-en">From IDR 650,000 / car (up to 5 pax)</div>
+            <div class="price-sub lang-zh">印尼盾 650,000 起 / 车（最多5人）</div>
+          </div>
+          <a class="btn-wa" target="_blank" rel="noopener"
+             href="https://wa.me/6281237846695?text=Hello%20You%20Le%20Holidays%2C%20I%20want%20to%20book%20South%20Bali%20%26%20Uluwatu%20Sunset%20Tour%20%2F%20%E6%88%91%E6%83%B3%E9%A2%84%E8%AE%A2%E5%8D%97%E9%83%A8%E4%B8%8E%E4%B9%8C%E9%B2%81%E7%93%A6%E5%9B%BE%E6%97%A5%E8%90%BD%E6%B8%B8">
+            Book Tour / 立即预订
+          </a>
+        </div>
+      </article>
+
+      <!-- 5. Nusa Penida One-Day Trip -->
+      <article class="card" data-cat="tour">
+        <span class="badge lang-en">Island All-In</span>
+        <span class="badge lang-zh">海岛全包</span>
+        <div class="title-en lang-en">Nusa Penida One-Day Trip (All-In)</div>
+        <div class="title-zh lang-zh">佩妮达岛一日游（全包）</div>
+        <p class="desc-en lang-en">Includes round-trip fast boat, private car + local driver/guide (Kelingking, Broken Beach, Angel's Billabong, Crystal Bay), &amp; lunch.</p>
+        <p class="desc-zh lang-zh">包含往返快船船票、佩妮达岛私人包车及当地司机/向导（打卡精灵坠崖、破碎海滩、天使浴池、水晶湾）及午餐。</p>
+        <div class="price-box">
+          <div>
+            <div class="price-main lang-en">From IDR 750,000 / pax</div>
+            <div class="price-sub lang-zh">印尼盾 750,000 起 / 人</div>
+          </div>
+          <a class="btn-wa" target="_blank" rel="noopener"
+             href="https://wa.me/6281237846695?text=Hello%20You%20Le%20Holidays%2C%20I%20want%20to%20book%20Nusa%20Penida%20One-Day%20Trip%20%2F%20%E6%88%91%E6%83%B3%E9%A2%84%E8%AE%A2%E4%BD%A9%E5%A6%AE%E8%BE%BE%E5%B2%9B%E4%B8%80%E6%97%A5%E6%B8%B8">
+            Book Trip / 立即预订
+          </a>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      You Le Holidays • WhatsApp: +62 812-3784-6695
+    </footer>
+  </div>
+
+  <script>
+    const langButtons = document.querySelectorAll('#lang-switch .btn-filter');
+    const catButtons = document.querySelectorAll('#cat-switch .btn-filter');
+    const cards = document.querySelectorAll('#catalog-list .card');
+
+    let currentLang = 'both';
+    let currentCat = 'all';
+
+    function applyLanguage() {
+      const enEls = document.querySelectorAll('.lang-en');
+      const zhEls = document.querySelectorAll('.lang-zh');
+
+      enEls.forEach((el) => {
+        el.classList.toggle('hidden', currentLang === 'zh');
+      });
+      zhEls.forEach((el) => {
+        el.classList.toggle('hidden', currentLang === 'en');
+      });
+    }
+
+    function applyCategory() {
+      cards.forEach((card) => {
+        const match = currentCat === 'all' || card.dataset.cat === currentCat;
+        card.classList.toggle('hidden', !match);
+      });
+    }
+
+    langButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        langButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentLang = btn.dataset.lang;
+        applyLanguage();
+      });
+    });
+
+    catButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        catButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentCat = btn.dataset.cat;
+        applyCategory();
+      });
+    });
+
+    applyLanguage();
+    applyCategory();
+  </script>
+</body>
+</html>
